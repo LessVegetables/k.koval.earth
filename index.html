@@ -176,6 +176,9 @@
       .report { padding: 24px 28px; }
       .report h3 { font-size: 24px; }
       .stamp { width: 104px; font-size: 18px; }
+      .show.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); }
+      .show.flip > .specimen { order: -1; }
+      .show.flip .specimen img { transform: rotate(-2deg); }
       .specimen { max-width: 340px; }
       .skills { grid-template-columns: 1fr 1fr; }
     }
@@ -336,10 +339,10 @@
       </section>
 
       <!-- Геологическая олимпиада ТПУ-2026: «испытание пласта» после проявления -->
-      <section class="show" id="olympiad">
+      <section class="show flip" id="olympiad">
         <div>
           <p class="depth" data-m="1862"><span class="en">1862 m · FORMATION TEST · TEAM RUN</span><span class="ru">1862 м · ИСПЫТАНИЕ ПЛАСТА · КОМАНДА</span></p>
-          <h2><span class="en">Team test — Geology Olympiad</span><span class="ru">Испытание — геологическая олимпиада</span></h2>
+          <h2><span class="en">National Student Olympiad in geology</span><span class="ru">ВСО Геологическая олимпиада</span></h2>
           <article class="report">
             <div class="report-top">
               <div class="en">
